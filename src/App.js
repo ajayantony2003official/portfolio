@@ -1,11 +1,14 @@
-import UserList from './components/UserList';
+import React from "react";
+import { BrowserRouter as Router } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import AppRoutes from "./routes/AppRoutes";
 
 function App() {
   return (
-    <div>
-      <h1>Interview Tracker</h1>
-      <UserList />
-    </div>
+    <Router>
+      <Navbar />
+      <AppRoutes />
+    </Router>
   );
 }
 
