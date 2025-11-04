@@ -1,0 +1,15 @@
+.custom-btn {
+  background: linear-gradient(90deg, #ff416c, #ea745f);
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: none;
+  transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+  border-radius: 20px;
+  transform: scale(0.98);
+}

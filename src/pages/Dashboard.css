@@ -1,0 +1,68 @@
+.dashboard {
+    /* space for navbar height */
+    animation: slideDown 1s ease-in-out;
+
+    height: 100vh;
+    /* full screen height */
+    width: 100%;
+    display: flex;
+    margin-top: 80px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    text-align: center;
+    color: #ffffff;
+    backdrop-filter: blur(10px);
+    padding: 20px;
+}
+
+/* Headline styles */
+.headline.main {
+    font-size: 5.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.headline,
+sub {
+    font-size: 2.0rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+/* Subheadline styles */
+.subheadline {
+    font-size: 1.0rem;
+    line-height: 1.6;
+    max-width: 700px;
+    color: #e0e0e0;
+}
+
+/* Optional: smooth fade-in effect */
+.dashboard {
+    animation: fadeInDown 1.2s ease-in-out;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+        /* start slightly above */
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        /* fall into place */
+    }
+}
+
+.button-group {
+    display: flex;
+    gap: 20px;
+    /* space between buttons */
+    justify-content: center;
+    /* optional: center them */
+}

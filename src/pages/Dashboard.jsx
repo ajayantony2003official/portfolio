@@ -1,31 +1,22 @@
-import React, { useEffect, useState } from "react";
-import { getUsersList } from "../api/apiClient";
+import React from "react";
+import "./Dashboard.css";
+import Button from "../components/Button";
+import MyExpertise from "../components/MyExpertise";
 
-function UserList() {
-    const [users, setUsers] = useState([]);
-
-    useEffect(() => {
-        const fetchUsers = async () => {
-            try {
-                const res = await getUsersList();
-                setUsers(res.data);
-            } catch (err) {
-                console.error("Error fetching users:", err);
-            }
-        };
-        fetchUsers();
-    }, []);
-
+function Dashboard() {
     return (
-        <div style={{ padding: "20px" }}>
-            <h2>All Users</h2>
-            <ul>
-                {users.map(u => (
-                    <li key={u.id}>{u.name} - {u.email}</li>
-                ))}
-            </ul>
+        <div className="dashboard">
+            <div className="headline main">Hey, i'm Ajay</div>
+            <div className="headline sub">Developer Who Loves Clean Code & Great UX</div>
+            <div className="subheadline">I specialize in crafting modern Flutter and React applications with scalable Java Spring Boot backends. Always learning, always building, always improving.</div>
+            <br /> <br />
+            <div className="button-group">
+                <Button text="View Resume" onClick={() => { }} />
+                <Button text="View Projects" onClick={() => { }} />
+            </div>
+             <MyExpertise />
         </div>
     );
 }
 
-export default UserList;
+export default Dashboard;

@@ -1,0 +1,23 @@
+.custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate3d(0, 0, 0);
+    transition: transform 0.1s ease-out;
+    mix-blend-mode: difference;
+    /* helps visibility on both light/dark bg */
+}
+
+/* Optional: enlarge cursor on hover over clickable elements */
+a:hover~.custom-cursor,
+button:hover~.custom-cursor {
+    width: 30px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.2);
+}
