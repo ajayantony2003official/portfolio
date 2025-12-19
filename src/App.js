@@ -10,7 +10,9 @@ function App() {
   return (
     <Router>
       <CustomCursor />
-      <Navbar />
+      <div className="navbar-wrapper">
+        <Navbar />
+      </div>
       <AppRoutes />
     </Router>
   );

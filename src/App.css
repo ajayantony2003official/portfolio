@@ -1,13 +1,32 @@
-body,
 html,
+body,
 #root {
-    cursor: none;
     height: 100%;
     margin: 0;
+    cursor: none;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;        /* Firefox */
+    -ms-overflow-style: none;     /* IE / Edge */
+}
+
+/* Chrome / Edge / Safari */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+#root::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+
+#root {
     background: linear-gradient(270deg, #0f0f10, #1a1a2e, #0f0f10);
     background-size: 600% 600%;
-    animation: gradientShift 12s ease infinite;
+    animation: gradientShift 6s ease infinite;
 }
+
 
 @keyframes gradientShift {
     0% {
