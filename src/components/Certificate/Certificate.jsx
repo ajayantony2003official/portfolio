@@ -1,10 +1,11 @@
 import React from "react";
 import "./Certificate.css";
+import ArrowBackground from "./ArrowBackground";
 
 function Certificate() {
     return (
-        <div className="certificate">
-           
+        <div className="certificate" id="certificate">
+            <ArrowBackground />
         </div>
     );
 }

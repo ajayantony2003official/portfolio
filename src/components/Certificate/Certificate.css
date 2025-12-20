@@ -1,6 +1,8 @@
 .certificate {
-    height: 100vh;
+    position: relative;
     width: 100%;
-
-    background-color: #ffffff;
+    height: 100vh;
+    background: white;
+    overflow: hidden;
+    /* 🔴 required */
 }

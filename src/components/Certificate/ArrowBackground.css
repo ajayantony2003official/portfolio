@@ -1,0 +1,26 @@
+.arrow-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.arrow {
+    position: absolute;
+    width: 80px;
+    transform-origin: center;
+    will-change: transform;
+}
+
+.center-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: rgba(0, 0, 0, 0.8);
+    /* Dark text */
+    pointer-events: none;
+    z-index: 1;
+}
